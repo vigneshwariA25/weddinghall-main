@@ -1,0 +1,3 @@
+# This workflow has been disabled because this is a React/Vite app, not a Jekyll app.
+# The active deployment workflow is defined in static.yml.
+on: []
